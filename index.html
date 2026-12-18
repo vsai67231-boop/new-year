@@ -1,0 +1,1138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Together We Shine - New Year 2027</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins','Noto Sans Telugu',sans-serif;
+    background:#080d25;
+    color:white;
+    overflow-x:hidden;
+}
+
+html{scroll-behavior:smooth;}
+
+section{
+    padding:85px 8%;
+    text-align:center;
+}
+
+h1,h2,h3{color:#ffd778;}
+
+.heading{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    color:#d7d8e8;
+    margin-bottom:35px;
+    line-height:1.8;
+}
+
+.telugu{
+    font-family:'Noto Sans Telugu',sans-serif;
+}
+
+button{
+    border:none;
+    outline:none;
+    padding:13px 28px;
+    border-radius:30px;
+    background:linear-gradient(45deg,#d99c37,#ffe7a0);
+    color:#17132a;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.06);
+    box-shadow:0 0 20px #ffd778;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:13px;
+    margin:10px 0;
+    border:1px solid #b99b5b;
+    border-radius:10px;
+    background:#111a38;
+    color:white;
+    font-family:inherit;
+    outline:none;
+}
+
+input::placeholder,textarea::placeholder{
+    color:#b8bdd1;
+}
+
+.card{
+    background:linear-gradient(145deg,#151e40,#10152f);
+    border:1px solid #7e693d;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 5px 25px #0005;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 30px #d6a94a25;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background:
+    radial-gradient(circle at top,#29365e 0%,transparent 45%),
+    linear-gradient(135deg,#080d25,#111a3b,#080d25);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero:before{
+    content:"✦     ✧       ✦       ✧      ✦";
+    position:absolute;
+    top:10%;
+    left:5%;
+    width:90%;
+    color:#ffe6a3;
+    font-size:25px;
+    letter-spacing:35px;
+    animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{opacity:.3;}
+    to{opacity:1;}
+}
+
+.hero h1{
+    font-size:clamp(38px,7vw,75px);
+    line-height:1.2;
+    text-shadow:0 0 25px #e4b85e;
+}
+
+.script{
+    font-family:'Great Vibes',cursive;
+    color:#ffe4a0;
+    font-size:clamp(35px,6vw,65px);
+    margin:15px;
+}
+
+.hero p{
+    color:#e5e4ee;
+    margin:15px;
+    line-height:1.8;
+}
+
+.hero .date{
+    color:#ffd778;
+    font-size:20px;
+    margin:15px;
+}
+
+/* VISITOR FORM */
+
+.form-box{
+    max-width:550px;
+    margin:auto;
+    padding:30px;
+    background:#111a38;
+    border:1px solid #9b8049;
+    border-radius:20px;
+}
+
+#welcomeMessage{
+    margin-top:20px;
+    color:#ffe5a1;
+    font-size:20px;
+}
+
+/* MEMORIES */
+
+.memory img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.memory h3{margin:10px;}
+
+/* QUIZ */
+
+.quiz-box{
+    max-width:750px;
+    margin:auto;
+    padding:35px;
+    border-radius:25px;
+    background:linear-gradient(145deg,#182448,#11152e);
+    border:1px solid #b39453;
+}
+
+.quiz-emoji{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.quiz-question{
+    text-align:left;
+    margin:22px 0;
+}
+
+.quiz-question label{
+    display:block;
+    color:#ffe3a0;
+    margin-bottom:7px;
+    font-weight:600;
+}
+
+.dream-result{
+    display:none;
+    margin-top:30px;
+    padding:25px;
+    background:#202c50;
+    border:1px solid #e4bd6b;
+    border-radius:18px;
+    text-align:left;
+    line-height:2;
+}
+
+.dream-result h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* MONTHS */
+
+.month-card{
+    min-height:150px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.month-card span{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+/* MESSAGES */
+
+.message-card{
+    line-height:1.9;
+}
+
+.message-card h3{
+    font-size:22px;
+    margin-bottom:12px;
+}
+
+/* MAKE A WISH */
+
+.wish-box{
+    max-width:600px;
+    margin:auto;
+    padding:30px;
+    border:1px solid #a88b50;
+    background:#111a38;
+    border-radius:20px;
+}
+
+#wishDisplay{
+    margin-top:20px;
+    color:#ffe5a1;
+    font-size:19px;
+}
+
+/* COUNTDOWN */
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin:30px 0;
+}
+
+.time-box{
+    min-width:100px;
+    padding:20px;
+    border:1px solid #d9b45f;
+    border-radius:15px;
+    background:#151e40;
+}
+
+.time-box span{
+    display:block;
+    font-size:35px;
+    color:#ffd778;
+    font-weight:700;
+}
+
+.time-box small{
+    color:#ddd;
+}
+
+/* FIREWORKS */
+
+#fireworksCanvas{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:100;
+}
+
+.celebration-text{
+    font-size:clamp(30px,6vw,60px);
+    color:#ffe5a1;
+    margin:25px 0;
+    text-shadow:0 0 20px #ffcc66;
+}
+
+/* FINAL WISHES */
+
+.final-wishes{
+    background:linear-gradient(160deg,#111a38,#241c3d,#080d25);
+}
+
+.final-wishes .card{
+    line-height:1.9;
+}
+
+.final-message{
+    font-family:'Great Vibes',cursive;
+    font-size:clamp(40px,7vw,70px);
+    color:#ffe5a1;
+    margin:35px 0 15px;
+}
+
+/* FOOTER */
+
+footer{
+    padding:30px 15px;
+    text-align:center;
+    background:#05091a;
+    color:#c5c5d4;
+    line-height:2;
+}
+
+footer span{color:#ffd778;}
+
+@media(max-width:600px){
+    section{padding:65px 5%;}
+    .heading{font-size:27px;}
+    .quiz-box{padding:20px;}
+    .time-box{min-width:75px;padding:14px;}
+    .time-box span{font-size:26px;}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<!-- 1. WELCOME -->
+
+<section class="hero" id="home">
+
+    <p class="script">A New Beginning...</p>
+
+    <h1>TOGETHER<br>WE SHINE 2027</h1>
+
+    <p class="telugu">
+        కొత్త ఆశలు... కొత్త కలలు... కొత్త ప్రయాణం...
+        <br>
+        మనందరి జీవితాల్లో ఆనందం నిండాలి!
+    </p>
+
+    <div class="date">01 • JANUARY • 2027</div>
+
+    <p>
+        Every ending brings a beautiful new beginning.
+        <br>
+        Let's welcome 2027 with love, hope and happiness.
+    </p>
+
+    <button onclick="document.getElementById('visitor').scrollIntoView()">
+        Enter Our Celebration ✨
+    </button>
+
+</section>
+
+
+<!-- 2. VISITOR FORM -->
+
+<section id="visitor">
+
+    <h2 class="heading">Who's Celebrating With Us? 💛</h2>
+
+    <p class="subtitle telugu">
+        ఈ అందమైన వేడుకలో పాల్గొంటున్న మీ గురించి చెప్పండి!
+    </p>
+
+    <div class="form-box">
+
+        <input type="text" id="visitorName"
+        placeholder="Enter your beautiful name">
+
+        <select id="relationship">
+            <option value="">Your relationship with us?</option>
+            <option>Family Member</option>
+            <option>Friend</option>
+            <option>Best Friend</option>
+            <option>Relative</option>
+            <option>Special Person</option>
+            <option>Well Wisher</option>
+        </select>
+
+        <button onclick="welcomeVisitor()">Join the Celebration ❤️</button>
+
+        <div id="welcomeMessage"></div>
+
+    </div>
+
+</section>
+
+
+<!-- 3. MEMORIES -->
+
+<section id="memories">
+
+    <h2 class="heading">Beautiful Memories 📸</h2>
+
+    <p class="subtitle telugu">
+        కొన్ని క్షణాలు చిన్నవే... కానీ వాటి జ్ఞాపకాలు ఎప్పటికీ పెద్దవే!
+    </p>
+
+    <div class="grid">
+
+        <div class="card memory">
+            <img src="https://placehold.co/600x400/182448/ffffff?text=Family+Memories" alt="Family memories">
+            <h3>Our Family ❤️</h3>
+            <p>Where life begins and love never ends.</p>
+        </div>
+
+        <div class="card memory">
+            <img src="https://placehold.co/600x400/263451/ffffff?text=Friends+Memories" alt="Friends memories">
+            <h3>Our Friends 🫂</h3>
+            <p>Crazy moments, endless laughter and unforgettable memories.</p>
+        </div>
+
+        <div class="card memory">
+            <img src="https://placehold.co/600x400/45304c/ffffff?text=Special+Memories" alt="Special memories">
+            <h3>Special Moments ✨</h3>
+            <p>Some memories stay in our hearts forever.</p>
+        </div>
+
+    </div>
+
+    <p class="subtitle" style="margin-top:25px;">
+        Replace these sample images with your own photos.
+    </p>
+
+</section>
+
+
+<!-- 4. DREAM QUIZ -->
+
+<section id="dreamQuiz">
+
+    <h2 class="heading">Your 2027 Dream Book 📖</h2>
+
+    <p class="subtitle telugu">
+        2027లో మీ కలలు ఏమిటి? మీ మనసులోని మాటలను ఇక్కడ రాయండి!
+    </p>
+
+    <div class="quiz-box">
+
+        <div class="quiz-emoji">🌟</div>
+
+        <h2 class="quiz-heading">Let's Discover Your Dreams!</h2>
+
+        <form id="dreamForm">
+
+            <div class="quiz-question">
+                <label>1. What is your biggest wish for 2027?</label>
+                <input id="dream1" required placeholder="Write your biggest dream...">
+            </div>
+
+            <div class="quiz-question">
+                <label>2. What do you want most in 2027?</label>
+                <select id="dream2" required>
+                    <option value="">Choose your answer</option>
+                    <option>Career and Study Success 🎓</option>
+                    <option>Good Health 🌿</option>
+                    <option>Happiness 😊</option>
+                    <option>Love and Friendship ❤️</option>
+                    <option>Peace of Mind 🕊️</option>
+                    <option>All of These ✨</option>
+                </select>
+            </div>
+
+            <div class="quiz-question">
+                <label>3. Which place is your dream destination?</label>
+                <input id="dream3" required placeholder="Your dream destination...">
+            </div>
+
+            <div class="quiz-question">
+                <label>4. What do you want to improve in yourself?</label>
+                <select id="dream4" required>
+                    <option value="">Choose your goal</option>
+                    <option>Confidence 💪</option>
+                    <option>Communication Skills 🗣️</option>
+                    <option>Time Management ⏰</option>
+                    <option>Healthy Habits 🌱</option>
+                    <option>Learning New Skills 💻</option>
+                    <option>Everything 🌟</option>
+                </select>
+            </div>
+
+            <div class="quiz-question">
+                <label>5. What makes you happiest?</label>
+                <select id="dream5" required>
+                    <option value="">Choose your happiness</option>
+                    <option>Family Time 👨‍👩‍👧</option>
+                    <option>Friends and Fun 🥳</option>
+                    <option>Travelling ✈️</option>
+                    <option>Achievements 🏆</option>
+                    <option>Peaceful Moments 🌸</option>
+                </select>
+            </div>
+
+            <div class="quiz-question">
+                <label>6. Who do you want beside you in 2027?</label>
+                <input id="dream6" required placeholder="Write their name...">
+            </div>
+
+            <div class="quiz-question">
+                <label>7. Describe your 2027 in one word.</label>
+                <input id="dream7" required placeholder="Your one word...">
+            </div>
+
+            <button type="submit">Create My Dream Card ✨</button>
+
+        </form>
+
+        <div class="dream-result" id="dreamResult">
+
+            <h3>🌟 YOUR 2027 DREAM CARD 🌟</h3>
+
+            <p id="resultContent"></p>
+
+            <p class="telugu" style="margin-top:20px;text-align:center;">
+                నీ కలలను నమ్ము... నీ ప్రయత్నాన్ని కొనసాగించు...
+                <br>
+                2027 నీ జీవితంలో ఒక అందమైన అధ్యాయం కావాలి! ❤️
+            </p>
+
+            <button onclick="resetDreams()">Try Again</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 5. TWELVE MONTHS -->
+
+<section id="months">
+
+    <h2 class="heading">12 Months • 12 New Memories 🌈</h2>
+
+    <p class="subtitle">
+        A new month, a new opportunity, a new reason to smile.
+    </p>
+
+    <div class="grid" id="monthGrid"></div>
+
+</section>
+
+
+<!-- 6. MESSAGES -->
+
+<section id="messages">
+
+    <h2 class="heading">A Few Words From The Heart 💌</h2>
+
+    <p class="subtitle telugu">
+        మన జీవితంలో ప్రత్యేకమైన ప్రతి ఒక్కరికీ కొన్ని ప్రేమపూర్వకమైన మాటలు...
+    </p>
+
+    <div class="grid">
+
+        <div class="card message-card">
+            <h3>For Mom ❤️</h3>
+            <p>
+                అమ్మా... నీ ప్రేమకు, నీ ఓర్పుకు, నీ త్యాగాలకు
+                ఎప్పటికీ కృతజ్ఞతలు.
+                2027లో నీ ముఖంపై చిరునవ్వు ఎప్పుడూ ఉండాలి.
+                <br><br>
+                Thank you for being my first home.
+            </p>
+        </div>
+
+        <div class="card message-card">
+            <h3>For Dad 💙</h3>
+            <p>
+                నాన్నా... నీ కష్టం, నీ ధైర్యం, నీ ఆశీర్వాదం
+                మా జీవితానికి ఎంతో విలువైనవి.
+                నీకు ఆరోగ్యం, ఆనందం ఎప్పుడూ ఉండాలి.
+                <br><br>
+                You are our strength.
+            </p>
+        </div>
+
+        <div class="card message-card">
+            <h3>For Siblings 🌸</h3>
+            <p>
+                గొడవలు, అల్లరి, నవ్వులు, చిన్న చిన్న తగాదాలు...
+                ఇవన్నీ మన జ్ఞాపకాలలో భాగం.
+                ఈ బంధం ఎప్పటికీ ఇలాగే ఉండాలి!
+            </p>
+        </div>
+
+        <div class="card message-card">
+            <h3>For Friends 🫂</h3>
+            <p>
+                మన నవ్వులకు కారణమైన మీ అందరికీ ధన్యవాదాలు.
+                దూరం ఎంతైనా మన స్నేహం ప్రత్యేకమే.
+                2027లో మరెన్నో మంచి జ్ఞాపకాలు సృష్టిద్దాం!
+            </p>
+        </div>
+
+        <div class="card message-card">
+            <h3>For Loved Ones 💛</h3>
+            <p>
+                మన జీవితంలో ఉండే మంచి మనుషులే
+                మన ప్రయాణాన్ని అందంగా మారుస్తారు.
+                మీ అందరికీ ప్రేమ, ప్రశాంతత, ఆనందం కలగాలి.
+            </p>
+        </div>
+
+        <div class="card message-card">
+            <h3>For Everyone 🌟</h3>
+            <p>
+                మీ కలలు నిజం కావాలి.
+                మీ ప్రయత్నాలకు మంచి ఫలితాలు రావాలి.
+                ప్రతి రోజూ కొత్త ఆశతో ముందుకు సాగాలి!
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 7. MAKE A WISH -->
+
+<section id="makeWish">
+
+    <h2 class="heading">Make A Wish ⭐</h2>
+
+    <p class="subtitle telugu">
+        మీ మనసులో ఉన్న ఒక అందమైన కోరికను ఇక్కడ రాయండి...
+    </p>
+
+    <div class="wish-box">
+
+        <textarea id="myWish" rows="4"
+        placeholder="My wish for 2027 is..."></textarea>
+
+        <button onclick="sendWish()">Send My Wish ✨</button>
+
+        <div id="wishDisplay"></div>
+
+    </div>
+
+</section>
+
+
+<!-- 8. COUNTDOWN -->
+
+<section id="countdown">
+
+    <h2 class="heading">The Countdown Begins! ⏳</h2>
+
+    <p class="subtitle">
+        Waiting for a brand-new year filled with beautiful possibilities.
+    </p>
+
+    <div class="countdown">
+
+        <div class="time-box">
+            <span id="days">00</span>
+            <small>Days</small>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+        </div>
+
+    </div>
+
+    <h3 id="countdownMessage">Every second brings us closer to a new beginning!</h3>
+
+</section>
+
+
+<!-- 9. FIREWORKS FINALE -->
+
+<section id="finale">
+
+    <h2 class="heading">Our Grand Celebration 🎆</h2>
+
+    <p class="subtitle telugu">
+        పాత జ్ఞాపకాలకు వీడ్కోలు...
+        కొత్త ఆశలకు స్వాగతం!
+    </p>
+
+    <div class="celebration-text">
+        HAPPY NEW YEAR 2027!
+    </div>
+
+    <p style="line-height:2;margin-bottom:25px;">
+        May this year bring endless happiness,
+        wonderful opportunities and beautiful memories.
+        <br>
+        Let's make every moment count!
+    </p>
+
+    <button onclick="startCelebration()">Celebrate Again 🎆</button>
+
+</section>
+
+
+<!-- 10. SPECIAL WISHES - LAST SECTION -->
+
+<section class="final-wishes" id="wishes">
+
+    <p class="script">One Last Thing...</p>
+
+    <h2 class="heading">Special New Year Wishes 💛</h2>
+
+    <p class="subtitle telugu">
+        ఈ వెబ్‌సైట్ చూసిన ప్రతి ఒక్కరికీ మనస్ఫూర్తిగా...
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>For Family ❤️</h3>
+            <p>
+                మీ ఇంట్లో ఎప్పుడూ నవ్వులు వినిపించాలి.
+                ఆరోగ్యం, ఐక్యత, ఆనందం మీ కుటుంబంలో నిండాలి.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>For Friends 🫂</h3>
+            <p>
+                మీ స్నేహం మరింత అందంగా మారాలి.
+                మీ కలలన్నీ ఒక్కొక్కటిగా నిజం కావాలి.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>For Loved Ones 💕</h3>
+            <p>
+                మీ జీవితంలో ప్రేమ, గౌరవం, నమ్మకం,
+                ప్రశాంతత ఎప్పటికీ తోడుగా ఉండాలి.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>For Dreamers 🌟</h3>
+            <p>
+                మీ కలలు ఎంత పెద్దవైనా వాటిని చేరుకునే
+                ధైర్యం, పట్టుదల మీలో ఉండాలి.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>For Everyone 🌍</h3>
+            <p>
+                ఎవరికీ బాధ కలగకుండా, ప్రతి ఒక్కరికీ
+                మంచి రోజులు రావాలని కోరుకుంటున్నాం.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>One Last Wish ✨</h3>
+            <p>
+                ఈ ఏడాది మీ జీవితంలో మీరు కోరుకున్న
+                మంచి మార్పులు రావాలి.
+                మీ చిరునవ్వు ఎప్పటికీ చెరిగిపోకూడదు!
+            </p>
+        </div>
+
+    </div>
+
+    <div class="final-message">Happy New Year 2027!</div>
+
+    <p class="telugu" style="line-height:2;">
+        మీ అందరి జీవితాల్లో వెలుగులు నిండాలి...
+        <br>
+        మీ ప్రతి అడుగులో విజయం తోడుగా ఉండాలి...
+        <br>
+        మన బంధాలు, మన జ్ఞాపకాలు ఎప్పటికీ అందంగా ఉండాలి! ❤️
+    </p>
+
+    <br>
+
+    <button onclick="startCelebration()">
+        One More Fireworks Show 🎆
+    </button>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    Made with <span>❤️</span> for Family, Friends and Everyone.
+    <br>
+    Together We Shine • 2027
+    <br>
+    <span>Keep Smiling. Keep Dreaming. Keep Shining.</span>
+</footer>
+
+
+<script>
+
+/* VISITOR GREETING */
+
+function welcomeVisitor(){
+
+    let name = document.getElementById("visitorName").value.trim();
+    let relation = document.getElementById("relationship").value;
+
+    if(name === "" || relation === ""){
+        alert("Please enter your name and relationship!");
+        return;
+    }
+
+    document.getElementById("welcomeMessage").innerHTML =
+    "Welcome, " + name + "! ❤️<br>" +
+    "We are happy to celebrate 2027 with you!<br>" +
+    "<small>You are our special " + relation + ".</small>";
+
+}
+
+
+/* TWELVE MONTHS */
+
+const months = [
+    ["January","❄️","A fresh beginning."],
+    ["February","❤️","A month of love."],
+    ["March","🌸","Grow with confidence."],
+    ["April","🌈","Find new opportunities."],
+    ["May","☀️","Fill your days with joy."],
+    ["June","🌿","Keep growing."],
+    ["July","🌧️","Stay strong through every season."],
+    ["August","🦋","Welcome positive changes."],
+    ["September","📚","Learn something new."],
+    ["October","🎉","Celebrate little victories."],
+    ["November","🍂","Be thankful for everything."],
+    ["December","🎄","End the year with beautiful memories."]
+];
+
+const monthGrid = document.getElementById("monthGrid");
+
+months.forEach(function(month){
+
+    monthGrid.innerHTML += `
+        <div class="card month-card">
+            <span>${month[1]}</span>
+            <h3>${month[0]}</h3>
+            <p>${month[2]}</p>
+        </div>
+    `;
+
+});
+
+
+/* DREAM QUIZ */
+
+document.getElementById("dreamForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    const answers = [
+        document.getElementById("dream1").value,
+        document.getElementById("dream2").value,
+        document.getElementById("dream3").value,
+        document.getElementById("dream4").value,
+        document.getElementById("dream5").value,
+        document.getElementById("dream6").value,
+        document.getElementById("dream7").value
+    ];
+
+    const questions = [
+        "Biggest Wish",
+        "What You Want Most",
+        "Dream Destination",
+        "Self Improvement",
+        "Your Happiness",
+        "Someone Beside You",
+        "Your 2027 in One Word"
+    ];
+
+    let result = "";
+
+    for(let i=0;i<answers.length;i++){
+
+        result += "<p><strong>" + questions[i] +
+        ":</strong> " + escapeHTML(answers[i]) + "</p>";
+
+    }
+
+    document.getElementById("resultContent").innerHTML = result;
+
+    document.getElementById("dreamResult").style.display = "block";
+
+    document.getElementById("dreamResult").scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+    startCelebration();
+
+});
+
+
+function resetDreams(){
+
+    document.getElementById("dreamForm").reset();
+
+    document.getElementById("dreamResult").style.display = "none";
+
+    document.getElementById("dreamQuiz").scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+function escapeHTML(value){
+
+    return value.replace(/[&<>"']/g,function(char){
+
+        return {
+            "&":"&amp;",
+            "<":"&lt;",
+            ">":"&gt;",
+            '"':"&quot;",
+            "'":"&#039;"
+        }[char];
+
+    });
+
+}
+
+
+/* MAKE A WISH */
+
+function sendWish(){
+
+    let wish = document.getElementById("myWish").value.trim();
+
+    if(wish === ""){
+        alert("Write your beautiful wish first!");
+        return;
+    }
+
+    document.getElementById("wishDisplay").innerHTML =
+    "✨ Your wish: " + escapeHTML(wish) +
+    "<br><br>May your beautiful wish come true in 2027! ❤️";
+
+    document.getElementById("myWish").value = "";
+
+    startCelebration();
+
+}
+
+
+/* COUNTDOWN - INDIA TIME */
+
+function updateCountdown(){
+
+    // January 1, 2027 at 12:00 AM Indian Standard Time
+    const target = new Date("2027-01-01T00:00:00+05:30").getTime();
+
+    const now = Date.now();
+
+    const difference = target - now;
+
+    if(difference <= 0){
+
+        document.getElementById("days").innerText = "00";
+        document.getElementById("hours").innerText = "00";
+        document.getElementById("minutes").innerText = "00";
+        document.getElementById("seconds").innerText = "00";
+
+        document.getElementById("countdownMessage").innerText =
+        "🎉 Welcome to 2027! Happy New Year!";
+
+        return;
+
+    }
+
+    const days = Math.floor(difference/(1000*60*60*24));
+    const hours = Math.floor((difference/(1000*60*60))%24);
+    const minutes = Math.floor((difference/(1000*60))%60);
+    const seconds = Math.floor((difference/1000)%60);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+
+/* FIREWORKS ANIMATION */
+
+const canvas = document.getElementById("fireworksCanvas");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+
+function resizeCanvas(){
+
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+}
+
+resizeCanvas();
+window.addEventListener("resize",resizeCanvas);
+
+
+function createFirework(){
+
+    const x = Math.random()*canvas.width;
+    const y = Math.random()*canvas.height*0.65;
+
+    const colors = [
+        "#ffd778",
+        "#ff719a",
+        "#8de7ff",
+        "#ffffff",
+        "#c5a1ff"
+    ];
+
+    const color = colors[Math.floor(Math.random()*colors.length)];
+
+    for(let i=0;i<55;i++){
+
+        const angle = Math.PI*2*i/55;
+        const speed = Math.random()*4+1;
+
+        particles.push({
+
+            x:x,
+            y:y,
+            vx:Math.cos(angle)*speed,
+            vy:Math.sin(angle)*speed,
+            life:80,
+            color:color
+
+        });
+
+    }
+
+}
+
+
+function animateFireworks(){
+
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    particles.forEach(function(p){
+
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.025;
+        p.life--;
+
+        ctx.globalAlpha = Math.max(p.life/80,0);
+        ctx.fillStyle = p.color;
+
+        ctx.beginPath();
+        ctx.arc(p.x,p.y,2.5,0,Math.PI*2);
+        ctx.fill();
+
+    });
+
+    ctx.globalAlpha = 1;
+
+    particles = particles.filter(p=>p.life>0);
+
+    requestAnimationFrame(animateFireworks);
+
+}
+
+animateFireworks();
+
+
+function startCelebration(){
+
+    for(let i=0;i<5;i++){
+
+        setTimeout(createFirework,i*350);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
